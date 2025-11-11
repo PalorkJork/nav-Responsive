@@ -1,0 +1,77 @@
+.d-cover{
+    width: 90%;
+    height: 500px;
+
+    margin: 230px auto;
+    position: relative;
+    border: 1px solid gray;
+}
+.d-left{
+    width: 40%;
+    height: 100%;
+
+    position: absolute;
+    left: 0;
+}
+.d-left img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: transform 0.5s ease;
+    cursor: pointer;
+}
+.d-left img:hover{
+    transform: scale(1.03);
+}
+.d-right{
+    width: 60%;
+    height: 100%;
+
+    position: absolute;
+    right: 0;
+    padding: 20px 50px;
+}
+.d-right .name{
+    font-size: 70px;
+    margin-bottom: 15px;
+}
+.d-right .price{
+    color: rgb(6, 230, 6);
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+.d-right .des{
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+.d-right label{
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+.d-right input{
+    font-size: 20px;
+    padding: 5px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+}
+.d-right .btn{
+    padding: 15px 50px;
+    background-color: rgb(53, 189, 53);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    margin-top: 10px;
+    margin-right: 20px;
+    cursor: pointer;
+}
+.d-right .btn:hover{
+    background-color: rgb(14, 100, 14);
+}
+.d-rate{
+    color: rgb(190, 190, 7);
+    margin-bottom: 15px;
+}
+.d-rate i{
+    margin-right: 5px;
+   
+}
